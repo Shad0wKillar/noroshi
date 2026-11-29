@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "keepalive-monitor"
+version = "0.1.0"
+description = "Monitor keep-alive logs and executable jobs with durable SMTP alerts"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+keepalive-monitor = "keepalive_monitor.__main__:main"
+
+[tool.setuptools]
+packages = ["keepalive_monitor"]
