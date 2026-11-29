@@ -5,7 +5,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from keepalive_monitor import mail, store
+from noroshi import mail, store
 
 
 class MonitorTest(unittest.TestCase):
@@ -21,7 +21,7 @@ class MonitorTest(unittest.TestCase):
 
     def cli(self, *args, code=0):
         env = {k: v for k, v in os.environ.items() if not k.startswith("KA_") and k not in {"Sender", "Receiver", "SMTP"}}
-        proc = subprocess.run([sys.executable, "-m", "keepalive_monitor", "--db", self.dbpath, *args],
+        proc = subprocess.run([sys.executable, "-m", "noroshi", "--db", self.dbpath, *args],
                               capture_output=True, text=True, env=env)
         self.assertEqual(proc.returncode, code, proc.stderr)
         return proc.stdout

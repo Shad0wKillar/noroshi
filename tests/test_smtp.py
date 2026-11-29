@@ -10,7 +10,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from keepalive_monitor.mail import send
+from noroshi.mail import send
 
 
 @unittest.skipUnless(shutil.which("openssl"), "requires openssl to generate a local test certificate")
