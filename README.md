@@ -64,7 +64,7 @@ Check the recipient's inbox. To use another provider, set `KA_SMTP_HOST` and `KA
 
 ```sh
 for job in resnet18-crnn-ocr chefgenie huggy; do
-  noroshi attach-log "$job" "$HOME/hf-keepalive/$job/keepalive.log" --stale-after 14400
+  noroshi attach-log "$job" "$HOME/heartbeats/$job/keepalive.log" --stale-after 14400
 done
 ```
 
