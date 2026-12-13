@@ -112,7 +112,7 @@ noroshi list
 noroshi detach cloud-ping
 ```
 
-Detaching removes the registration and its queued alerts. Remove any corresponding scheduled `run` command yourself. An email already in flight may still arrive. By default the registry lives at `~/.noroshi/jobs.sqlite3`. Existing installations continue using `~/.keepalive-monitor/jobs.sqlite3` if the new path is absent. To choose another database, set `KA_DB` or pass `--db PATH` before the subcommand.
+Detaching removes the registration and its queued alerts. Remove any corresponding scheduled `run` command yourself. An email already in flight may still arrive. By default the registry lives at `~/.noroshi/jobs.sqlite3`. To choose another database, set `KA_DB` or pass `--db PATH` before the subcommand.
 
 ## Operational details
 

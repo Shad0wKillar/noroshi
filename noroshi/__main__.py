@@ -23,10 +23,7 @@ def positive(value):
 
 def parser():
     cli = argparse.ArgumentParser(prog="noroshi")
-    legacy_db = Path.home() / ".keepalive-monitor/jobs.sqlite3"
     default_db = Path.home() / ".noroshi/jobs.sqlite3"
-    if legacy_db.is_file() and not default_db.exists():
-        default_db = legacy_db
     cli.add_argument("--db", default=os.getenv("KA_DB", str(default_db)))
     subs = cli.add_subparsers(dest="action", required=True)
     log = subs.add_parser("attach-log", help="watch new complete lines in an existing file")
